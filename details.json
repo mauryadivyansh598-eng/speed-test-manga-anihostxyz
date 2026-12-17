@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "mangaId": "mng_srewmoyjb7",
+  "title": "Speed Test Manga",
+  "slug": "speed-test-manga",
+  "alternativeTitles": [],
+  "description": "d",
+  "type": "manga",
+  "status": "ongoing",
+  "publicationYear": null,
+  "language": "en",
+  "authors": [],
+  "artists": [],
+  "categories": [
+    "Action"
+  ],
+  "tags": [],
+  "contentRating": "safe",
+  "readingDirection": "rtl",
+  "images": {
+    "cover": "https://raw.githubusercontent.com/mauryadivyansh598-eng/speed-test-manga-anihostxyz/main/details/cover.png",
+    "hero": null,
+    "backdrop": null
+  },
+  "totalChapters": 0,
+  "latestChapter": null,
+  "chapters": [],
+  "repository": {
+    "owner": "mauryadivyansh598-eng",
+    "name": "speed-test-manga-anihostxyz",
+    "branch": "main"
+  },
+  "createdAt": "2026-12-17T08:12:12.949Z",
+  "updatedAt": "2026-12-17T08:12:12.949Z",
+  "deletedAt": null
+}
